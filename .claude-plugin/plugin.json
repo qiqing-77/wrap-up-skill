@@ -1,0 +1,7 @@
+{
+  "name": "wrap-up",
+  "version": "1.0.0",
+  "description": "Close out a Claude Code session before archiving it: save decisions, check git/branches/PRs, clean up, and report whether it is safe to archive.",
+  "author": { "name": "qiqing-77" },
+  "license": "MIT"
+}

@@ -1,0 +1,7 @@
+CLAUDE.md
+AGENTS.md
+.claude/
+HANDOFF*
+.env
+.env.*
+*.key

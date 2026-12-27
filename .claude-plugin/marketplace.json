@@ -1,0 +1,11 @@
+{
+  "name": "wrap-up",
+  "owner": { "name": "qiqing-77" },
+  "plugins": [
+    {
+      "name": "wrap-up",
+      "source": "./",
+      "description": "Close out a Claude Code session before archiving it: save decisions, check git/branches/PRs, clean up, and report whether it is safe to archive."
+    }
+  ]
+}
